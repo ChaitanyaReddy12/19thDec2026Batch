@@ -1,0 +1,68 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "orangehrm-application-verification;verify-login-functionality-for-the-orangehrm-application",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Verify Login functionality for the OrangeHRM Application",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I launch the OrangeHRM Application",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\Pom.ts:17"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "I launch the chromium browser",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\Steps.ts:15"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "OTP verification",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\Steps.ts:1899"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@method",
+            "line": 20
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "orangehrm-application-verification",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OrangeHRM Application Verification",
+    "tags": [],
+    "uri": "PlaywrightAutomationCode\\FeatureFiles\\Pom.feature"
+  }
+]
